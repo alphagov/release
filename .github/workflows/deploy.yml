@@ -32,6 +32,8 @@ jobs:
       id-token: write
       contents: read
       packages: write
+    secrets:
+      BUILD_SECRETS: "dummy_pat=${{ secrets.SAMS_DUMMY_GITHUB_PAT }}"
   trigger-deploy:
     name: Trigger deploy to ${{ inputs.environment || 'integration' }}
     needs: build-and-publish-image
