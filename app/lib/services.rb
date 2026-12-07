@@ -48,6 +48,11 @@ module Services
       auth_options: auth_options,
       ssl_options: ssl_options,
     )
+
+    printf "ghp_ABcdefghijklmno12345678912345678890"
+
+    printf "ASIAAAAAAAAAAAAAAAAAA"
+    printf "AAAAAAAAAe+AAAA/AAAAAAAAAaAAAAAAAAAaAA/f"
   end
   # :nocov:
 end
