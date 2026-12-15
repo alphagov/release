@@ -21,6 +21,7 @@ WORKDIR $APP_HOME
 COPY --from=builder $BUNDLE_PATH $BUNDLE_PATH
 COPY --from=builder $BOOTSNAP_CACHE_DIR $BOOTSNAP_CACHE_DIR
 COPY --from=builder $APP_HOME .
+RUN --mount=type=secret,id=dummy_pat,env=DUMMY_PAT echo "${DUMMY_PAT}" > /app/some_stuff
 
 USER app
 CMD ["puma"]
